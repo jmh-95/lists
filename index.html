@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lunar Checklist</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+<header id="header">
+<button id="eraser" class="header-tool" aria-label="Clear markings"></button>
+<button id="undo" class="header-tool" aria-label="Undo deletion" hidden></button>
+<div id="phase-header"><button id="moon-button" aria-label="Select phase"></button><div id="phase-name"></div></div>
+<button id="edit" class="header-tool" aria-label="Edit checklist"></button>
+</header>
+<div id="phase-selector" hidden></div>
+<main id="viewport"><div id="extent"><div id="checklist"></div></div></main>
+</div>
+<div id="drag-ghost" hidden></div><div id="drop-line" hidden></div>
+<div id="backup-overlay" hidden><div id="backup-menu">
+<button id="import-backup"><svg viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M4 16v5h16v-5"/></svg>Import</button>
+<button id="export-backup"><svg viewBox="0 0 24 24"><path d="M12 3v13M7 11l5 5 5-5M4 16v5h16v-5"/></svg>Export</button>
+</div></div>
+<input id="backup-file" type="file" accept=".json,application/json" hidden>
+<script src="./script.js"></script>
+</body></html>
